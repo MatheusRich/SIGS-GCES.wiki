@@ -8,5 +8,5 @@
 * [**Resultados**](https://github.com/MatheusRich/SIGS-GCES/wiki/Resultados---Sprint-01)
 
 ## Sprint 02
-* [**Planejamento**]()
+* [**Planejamento**](https://github.com/MatheusRich/SIGS-GCES/wiki/Planejamento---Sprint-02)
 * [[ Resultados ]]
