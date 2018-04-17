@@ -8,4 +8,5 @@ Este é o _fork_ do repositório do SIGS da disciplina de GCES.
 |---|---|---|
 | Guilherme da Luz | guilherme.daluz@outlook.com | daluzguilherme |
 | Jhonatan Alves | jhon_fla@hotmail.com | jhonalves |
+| Marco Kuroiva | marco.antonior10@gmail.com | MarcoRLK |
 | Matheus Richard | matheusrichardt@gmail.com | MatheusRich |
