@@ -5,7 +5,7 @@
 # SIGS
 ## Sprint 01
 * [**Planejamento**](https://github.com/MatheusRich/SIGS-GCES/wiki/Planejamento---Sprint-01)
-* [**Resultados**]()
+* [**Resultados**](https://github.com/MatheusRich/SIGS-GCES/wiki/Resultados---Sprint-01)
 
 ## Sprint 02
 * [**Planejamento**]()
