@@ -1,7 +1,7 @@
 # Resultados Sprint 01
 Nesta Sprint foram cadastradas 13 novas issues, das quais 10 foram concluídas. Os pareamentos livres puderam ajudar a equipe se integrar inicialmente, e cada um contribuir (inicialmente) da forma que se sentiu mais eficiente.
 
-# Principais Issues Concluídas
+# Issues
 
 :white_check_mark: [**Dockerizar Aplicação**](https://github.com/MatheusRich/SIGS-GCES/pull/5)
 
@@ -18,9 +18,6 @@ Nesta Sprint foram cadastradas 13 novas issues, das quais 10 foram concluídas. 
 :white_check_mark: [**Melhoria de Seeds**](https://github.com/fga-gpp-mds/2017.1-SIGS/pull/124)
 
 :white_check_mark: [**Correção da Build**](https://github.com/MatheusRich/SIGS-GCES/pull/22)
-
-:white_check_mark: [****]()
-
 
 
 # Pendências e Problemas Identificados
