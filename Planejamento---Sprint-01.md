@@ -6,5 +6,6 @@ Por se tratar da primeira sprint, a equipe optou por manter os pareamentos livre
 
 * [**Dockerizar Aplicação**](https://github.com/MatheusRich/SIGS-GCES/issues/1)
 * [**Objetos sendo exibidos na tela**](https://github.com/MatheusRich/SIGS-GCES/issues/2)
-* [****](https://github.com/MatheusRich/SIGS-GCES/issues/3)
-* [****](https://github.com/MatheusRich/SIGS-GCES/issues/3)
+* [**Template de Issues**](https://github.com/MatheusRich/SIGS-GCES/issues/3)
+* [**Template de Pull Requests**](https://github.com/MatheusRich/SIGS-GCES/issues/4)
+* [**Configurar Integração Contínua**](https://github.com/MatheusRich/SIGS-GCES/issues/8)
