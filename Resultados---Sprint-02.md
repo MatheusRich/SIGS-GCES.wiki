@@ -7,6 +7,8 @@ Assim, foram criadas 3 issues:
 * [#28 - Atualizar Travis para Postgres](https://github.com/MatheusRich/SIGS-GCES/issues/28)
 
 
+Entretanto, 
+
 # Issues
 :x: [**#21 Configurar o banco de dados de desenvolvimento como Postgres**](https://github.com/MatheusRich/SIGS-GCES/pull/27/files)
 
