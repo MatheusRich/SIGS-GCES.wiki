@@ -1,5 +1,11 @@
 # Resultados Sprint 02
-Nesta sprint
+Nesta sprint boa parte do time estava focada em reconfigurar o ambiente de desenvolvimento para utilizar o banco de dados Postgres. Isso se deu devido a uma inconsistência entre o sistema em produção e o sistema de desenvolvimento (pois havia um bug apenas em desenvolvimento).
+
+Assim, foram criadas 3 issues: 
+* [#21 - Reconfigurar o banco de dados de desenvolvimento como Postgres](https://github.com/MatheusRich/SIGS-GCES/issues/21)
+* [#24 - Atualizar Docker para Postgres](https://github.com/MatheusRich/SIGS-GCES/issues/24)
+* [#28 - Atualizar Travis para Postgres](https://github.com/MatheusRich/SIGS-GCES/issues/28)
+
 
 # Issues
 :x: [**#21 Configurar o banco de dados de desenvolvimento como Postgres**](https://github.com/MatheusRich/SIGS-GCES/pull/27/files)
