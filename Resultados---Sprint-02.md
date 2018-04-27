@@ -7,7 +7,11 @@ Assim, foram criadas 3 issues:
 * [#28 - Atualizar Travis para Postgres](https://github.com/MatheusRich/SIGS-GCES/issues/28)
 
 
-Entretanto, 
+Entretanto, durante a refatoração do Travis, notou-se que não havia nenhuma referência à Postgres na seção de deploy. Investigando mais profundamente não foi possível encontrar nenhum arquivo no projeto que referenciasse este banco. Então, gerou-se a dúvida se o banco de produção era realmente diferente do de desenvolvimento. 
+
+O grupo acreditava que o banco era Postgres devido a inconsistência encontrada, e ao fato do db padrão do Heroku ser Postgres. Nossas pesquisas não nos direcionaram a nenhum resultado, portanto consultamos os antigos mantenedores do projeto. Após isso, constatou-se que o banco de dados de produção era realmente MySQL, portanto nossas suspeitas mostraram-se infundadas.
+
+Infelizmente isso só foi identificado ao fim da sprint, após muito tempo ser demandado na reconfiguração do ambiente. Aos membros que estavas alocados para as histórias citadas anteriormente coube fechar quaisquer issues disponíveis.
 
 # Issues
 :x: [**#21 Configurar o banco de dados de desenvolvimento como Postgres**](https://github.com/MatheusRich/SIGS-GCES/pull/27/files)
