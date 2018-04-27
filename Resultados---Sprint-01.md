@@ -1,5 +1,5 @@
 # Resultados Sprint 01
-Nesta Sprint foram cadastradas 13 novas issues, das quais 10 foram concluídas. Os pareamentos livres puderam ajudar a equipe se integrar inicialmente, e cada um contribuir (inicialmente) da forma que se sentiu mais eficiente.
+Nesta Sprint foram cadastradas 13 novas issues, das quais 10 foram concluídas. Os pareamentos livres puderam ajudar a equipe se integrar inicialmente, e cada um contribuir da forma que se sentiu mais eficiente.
 
 # Issues
 
