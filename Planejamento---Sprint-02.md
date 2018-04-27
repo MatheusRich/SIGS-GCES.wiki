@@ -1,5 +1,5 @@
 # Planejamento Sprint 02
-Nesta sprint foram alocadas, inicialmente, as issues restantes do repositório. Além disso, foram criadas novas issues a partir de problemas já identificados no software.
+Nesta sprint foram alocadas, inicialmente, as issues restantes do repositório. Além disso, foram criadas novas issues a partir de problemas já identificados no software. Cabe a equipe investigar o software e levantar novas demandas.
 
 # Issues Planejadas
 
