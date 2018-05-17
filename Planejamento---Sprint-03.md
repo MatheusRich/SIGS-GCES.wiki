@@ -1,8 +1,9 @@
 # Planejamento Sprint 03
-Nesta sprint foram alocadas, inicialmente, as issues restantes do repositório. Além disso, foram criadas novas issues a partir de problemas já identificados no software. Cabe a equipe investigar o software e levantar novas demandas.
+Nesta sprint foi realizada uma reunião com a cliente do software. Essa reunião possibilitou tirar dúvidas e elicitar novos requisitos. Isso resultou na criação de várias novas issues, principalmente na usabilidade do software. Além disso, percebeu-se a necessidade da equipe manter um deploy da aplicação também, de forma que o cliente possa ver nossas alterações a qualquer momento.
 
 # Issues Planejadas
 
-* [**Configurar o banco de dados de desenvolvimento como Postgres**](https://github.com/MatheusRich/SIGS-GCES/issues/21)
-* [**Corrigir problema com server.pid**](https://github.com/MatheusRich/SIGS-GCES/issues/17)
-* [**Criar página de 'not found'**](https://github.com/MatheusRich/SIGS-GCES/issues/19)
+* [**Rodar os seeds duas vezes cria dados duplicados**](https://github.com/MatheusRich/SIGS-GCES/issues/38)
+* [**Fazer deploy da aplicação**](https://github.com/MatheusRich/SIGS-GCES/issues/39)
+* [**Configurar deploy contínuo**](https://github.com/MatheusRich/SIGS-GCES/issues/48)
+
