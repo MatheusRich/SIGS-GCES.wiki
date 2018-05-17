@@ -4,6 +4,8 @@ Nesta sprint foi realizada uma reunião com a cliente do software. Essa reunião
 # Issues Planejadas
 
 * [**Rodar os seeds duas vezes cria dados duplicados**](https://github.com/MatheusRich/SIGS-GCES/issues/38)
+* [**Não restringir horário para alocação de turmas**](https://github.com/MatheusRich/SIGS-GCES/issues/45)
+* [**Apresentar cargo do solicitante**](https://github.com/MatheusRich/SIGS-GCES/issues/44)
 * [**Fazer deploy da aplicação**](https://github.com/MatheusRich/SIGS-GCES/issues/39)
 * [**Configurar deploy contínuo**](https://github.com/MatheusRich/SIGS-GCES/issues/48)
 
