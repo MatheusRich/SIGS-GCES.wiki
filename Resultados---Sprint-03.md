@@ -11,7 +11,7 @@ Nesta Sprint foram cadastradas 9 novas issues, derivadas da reunião realizada c
 
 :white_check_mark: [**Tornar blocos na home do usuário clicáveis**](https://github.com/MatheusRich/SIGS-GCES/pull/51/files)
 
-:white_check_mark: [https://github.com/MatheusRich/SIGS-GCES/issues/30](https://github.com/MatheusRich/SIGS-GCES/pull/50/files)
+:white_check_mark: [Prédios listados "aleatoriamente"](https://github.com/MatheusRich/SIGS-GCES/pull/50/files)
 
 :white_check_mark: [**Fazer deploy da aplicação**](https://github.com/MatheusRich/SIGS-GCES/pull/47/files)
 
