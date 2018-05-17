@@ -19,3 +19,4 @@ Nesta Sprint foram cadastradas 9 novas issues, derivadas da reunião realizada c
 
 
 # Pendências e Problemas Identificados
+Após a reunião com o cliente identificamos diversos problemas de navegação na aplicação. Isso possibilitou a criação de diversas issues, porém não foi possível resolvê-las por inteiro em uma sprint. Além disso, há diversos problema de duplicação código.
