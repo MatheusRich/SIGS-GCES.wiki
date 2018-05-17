@@ -19,4 +19,3 @@ Nesta Sprint foram cadastradas 9 novas issues, derivadas da reunião realizada c
 
 
 # Pendências e Problemas Identificados
-Nenhuma das issues inicialmente identificadas ficou pendente. Entretanto, o grupo encontrou diversos problemas no projeto. Foram identificados diversas quebras do padrão MVC do código, além da diferença entre os bancos de dados de produção e desenvolvimento que dificultam o DevOps.
