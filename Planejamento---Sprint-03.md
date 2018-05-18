@@ -10,4 +10,6 @@ Nesta sprint foi realizada uma reunião com a cliente do software. Essa reunião
 * [**Prédios listados "aleatoriamente"**](https://github.com/MatheusRich/SIGS-GCES/issues/30)
 * [**Fazer deploy da aplicação**](https://github.com/MatheusRich/SIGS-GCES/issues/39)
 * [**Configurar deploy contínuo**](https://github.com/MatheusRich/SIGS-GCES/issues/48)
+* [**Paginar Salas e Turmas**](https://github.com/MatheusRich/SIGS-GCES/issues/42)
+
 
