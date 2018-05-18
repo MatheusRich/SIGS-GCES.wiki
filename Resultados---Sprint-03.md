@@ -17,6 +17,8 @@ Nesta Sprint foram cadastradas 9 novas issues, derivadas da reunião realizada c
 
 :white_check_mark: [**Configurar deploy contínuo**](https://github.com/MatheusRich/SIGS-GCES/pull/47/files)
 
+:x: [**Paginar Salas e Turmas**](https://github.com/MatheusRich/SIGS-GCES/issues/42)
+
 
 # Pendências e Problemas Identificados
 Após a reunião com o cliente identificamos diversos problemas de navegação na aplicação. Isso possibilitou a criação de diversas issues, porém não foi possível resolvê-las por inteiro em uma sprint. Além disso, há diversos problema de duplicação código.
