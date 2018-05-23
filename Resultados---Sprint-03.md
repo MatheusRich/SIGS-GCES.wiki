@@ -17,7 +17,7 @@ Nesta Sprint foram cadastradas 9 novas issues, derivadas da reunião realizada c
 
 :white_check_mark: [**Configurar deploy contínuo**](https://github.com/MatheusRich/SIGS-GCES/pull/47/files)
 
-:x: [**Paginar Salas e Turmas**](https://github.com/MatheusRich/SIGS-GCES/issues/42)
+:white_check_mark:  [**Paginar Salas e Turmas**](https://github.com/MatheusRich/SIGS-GCES/issues/42)
 
 
 # Pendências e Problemas Identificados
