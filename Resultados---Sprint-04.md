@@ -1,4 +1,5 @@
 # Resultados Sprint 04
+Nesta sprint a maior parte das issues foi concluída, melhorando as funcionalidades de um coordenador. Acreditava-se que um coordenador poderia aceitar ou recusar qualquer solicitação, porém verificou-se que, na verdade, ele podia aceitar/recusar solicitações no seu próprio departamento. Esse comportamento é incorreto, pois um coordenador não deveria precisar solicitar uma sala para "si mesmo". Assim, esse comportamento controverso foi removido.
 
 # Issues
 
