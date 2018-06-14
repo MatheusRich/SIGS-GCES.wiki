@@ -1,1 +1,2 @@
-#Planejamento Sprint 05
+# Planejamento Sprint 05
+Esta sprint, em particular, é voltada para a melhoria do código da aplicação utilizando técnicas de **clean code**. Devido à esta particularidade, não será alocada nenhuma issue previamente, dado que estas serão criadas à media em que forem identificadas no código.
