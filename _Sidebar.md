@@ -19,3 +19,7 @@
 ## Sprint 04
 * [**Planejamento**](https://github.com/MatheusRich/SIGS-GCES/wiki/Planejamento---Sprint-04)
 * [ **Resultados** ](https://github.com/MatheusRich/SIGS-GCES/wiki/Resultados---Sprint-04)
+
+## Sprint 05
+* [**Planejamento**](https://github.com/MatheusRich/SIGS-GCES/wiki/Planejamento---Sprint-05)
+* [ **Resultados** ](https://github.com/MatheusRich/SIGS-GCES/wiki/Resultados---Sprint-05)
