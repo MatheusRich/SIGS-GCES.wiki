@@ -1,6 +1,6 @@
 # Apresentação Final
 
-## Resultados
+## Desenvolvimento
 
 ### Sprint 01
 * [**Planejamento**](https://github.com/MatheusRich/SIGS-GCES/wiki/Planejamento---Sprint-01)
@@ -26,3 +26,5 @@
 ### Sprint 06
 * [**Planejamento**](https://github.com/MatheusRich/SIGS-GCES/wiki/Planejamento---Sprint-06)
 * [ **Resultados** ](https://github.com/MatheusRich/SIGS-GCES/wiki/Resultados---Sprint-06)
+
+## Resultados
