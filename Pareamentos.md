@@ -13,10 +13,13 @@
 
 ## Jhonatan e Indiara
 ### Sprint 03
-#### Issue: Prédios listados "aleatoriamente"
+#### Prédios listados "aleatoriamente" - [Issue 30](https://github.com/MatheusRich/SIGS-GCES/issues/30)
 * Jhonatan, signed off by Indiara: [Ordering buildings by name](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/192b6ec743207a2aec2db1105a836ebb00b8b965)
-* Jhonatan, signed off by Indiara: [Making blocks in user home clickables](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/bb8e18aff6d44996b7852f964ddbac376b7f9853)
 * Indiara, signed off by Jhonatan: [Fixing code to pass tests](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/8a7f60e6d398c3b4a5d78403572912b5ce707428)
+#### Tornar blocos na home do usuário clicáveis - [Issue 40](https://github.com/MatheusRich/SIGS-GCES/issues/40)
+* Jhonatan, signed off by Indiara: [Making blocks in user home clickables](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/bb8e18aff6d44996b7852f964ddbac376b7f9853)
+### Sprint 04
+#### Trocar os usuários do seed & Rodar os seeds duas vezes cria dados duplicados - [Issue 37](https://github.com/MatheusRich/SIGS-GCES/issues/37) e [Issue 38](https://github.com/MatheusRich/SIGS-GCES/issues/38)
 * Jhonatan, signed off by Indiara: [Now seed doesnt creates duplicated data](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/3b9bc7cdfaf97356298620f12d0d7c8204b12591)
 * Indiara, signed off by Jhonatan: [Changing users names in seed.rb](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/b927829dc861b61a0fd50000f240bc0898234e68)
 * Jhonatan, signed off by Indiara: [Updating model to reflect changes in shift proprieties](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/585cd18915bc558d342448cef29a1a887eb87e64)
@@ -32,26 +35,26 @@
 
 ## Jhonatan e Marco Antonio
 ### Sprint 01
-#### Issue: [Dockerizar aplicação](https://github.com/MatheusRich/SIGS-GCES/issues/1)
+#### Dockerizar aplicação - [Issue 01](https://github.com/MatheusRich/SIGS-GCES/issues/1)
 * Marco, signed off by Jhonatan: [Dockerizing the Application](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/2f7f78ce1fc530e5fda21df37a0748093fa5655a)
-#### Issue: [Atualizar tutorial de configuração de ambiente](https://github.com/MatheusRich/SIGS-GCES/issues/6)
+#### Atualizar tutorial de configuração de ambiente - [Issue 06](https://github.com/MatheusRich/SIGS-GCES/issues/6)
 * Marco, signed off by Jhonatan: [Updating the GCS tutorial to set up docker](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/b37e31d0cd9a765cc63bb606401bb20d77cf5c9e)
 * Marco, signed off by Jhonatan: [Updating docker tutorial to set up the environment](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/ee344ee2261d3e19913b67f89390a143831e0750)
-#### Issue: [Corrigir teste funcional](https://github.com/MatheusRich/SIGS-GCES/issues/14)
+#### Corrigir teste funcional - [Issue 14](https://github.com/MatheusRich/SIGS-GCES/issues/14)
 * Marco, signed off by Jhonatan: [Adding functional test step to change allocation period](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/7c8a6f44a8651cb5a56ff7b011e10685e83d8541)
 ### Sprint 02
-#### Issue: [Corrigir problema com server.pid](https://github.com/MatheusRich/SIGS-GCES/issues/17)
+#### Corrigir problema com server.pid - [Issue 17](https://github.com/MatheusRich/SIGS-GCES/issues/17)
 * Jhonatan, signed off by Marco: [Creating script to run server properly](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/efcd854c61f1055006ffc735e9580aceaeb15402)
 * Jhonatan, signed off by Marco: [Adding command to run script in the docker container](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/a03e0a86f82965ff772d968335cffedf812d47fd)
 * Jhonatan, signed off by Marco: [Updating git ignore file](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/a1fce456142ae4447d08630c0bd2886a2dc95eed)
-#### Issue: [Melhorar tela de apresentação das Salas](https://github.com/MatheusRich/SIGS-GCES/issues/31)
+#### Melhorar tela de apresentação das Salas - [Issue 31](https://github.com/MatheusRich/SIGS-GCES/issues/31)
 * Marco, signed off by Jhonatan: [Filtering rooms by department](https://github.com/MatheusRich/SIGS-GCES/pull/36/commits/a8442c850011b5eafb3df7a77bb2823045740c89)
 * Marco, signed off by Jhonatan: [Setting default department selected for filter](https://github.com/MatheusRich/SIGS-GCES/pull/36/commits/dc8c7d044777135def6afd9f4d4d5f1826078454)
 * Marco, signed off by Jhonatan: [Making exception for user that doesnt belong to a department in filtering by department](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/afea28b9a62c05f96cccf184bbe0c76b2a4c75b3)
 ### Sprint 06
-#### Issue: [Corrigir a solicitação de alocação](https://github.com/MatheusRich/SIGS-GCES/issues/90)
+#### Corrigir a solicitação de alocação - [Issue 90](https://github.com/MatheusRich/SIGS-GCES/issues/90)
 * Marco, signed off by Jhonatan: [Removing useless shift validation to solicitate allocation](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/19244f96b072776ff313ca99e0546d9438c4484f)
-#### Issue: [Estilizar paginação](https://github.com/MatheusRich/SIGS-GCES/issues/55)
+#### Estilizar paginação - [Issue 55](https://github.com/MatheusRich/SIGS-GCES/issues/55)
 * Jhonatan, signed off by Marco: [Adding new pagination style in rooms and school_rooms views](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/ba0d33cb9657021b299eb9b5012fd86fbc9db6f3)
 * Jhonatan, signed off by Marco: [Adding gems to new pagination style](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/d395793467a996e231894a4b62d5be7812e4f9e6)
 * Jhonatan, signed off by Marco: [Improving pagination placement in rooms and school_rooms views](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/b8951f37f33c61e99603e519724f4809801469da)
