@@ -13,9 +13,11 @@ Nesta sprint a maior parte das issues foi concluída, melhorando as funcionalida
 
 :white_check_mark: [**Adicionar Ícones**](https://github.com/MatheusRich/SIGS-GCES/pull/59)
 
+:xwhite_check_mark: [**Melhorar navbar**](https://github.com/MatheusRich/SIGS-GCES/pull/74)
+
 :x: [**Apresentar cargo do solicitante**](https://github.com/MatheusRich/SIGS-GCES/issues/44)
 
-:x: [**Melhorar navbar**](https://github.com/MatheusRich/SIGS-GCES/issues/43)
+
 
 
 
