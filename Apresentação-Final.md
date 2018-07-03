@@ -42,6 +42,9 @@
 ![](https://i.imgur.com/xq9Iiax.png)
 ![](https://i.imgur.com/iBGLWen.png)
 
+### Commits em Pareamento
+[Pareamentos](https://github.com/MatheusRich/SIGS-GCES/wiki/Pareamentos)
+
 ## Dificuldades
 * Problemas para usar o Vagrant;
 * Falta de issues;
