@@ -1,5 +1,5 @@
 # Resultados Sprint 06
-Nesta sprint foram realizadas diversas refatorações no código, a fim de melhorá-lo utilizando os princípios do Clean Code e SOLID. Seguem-se as modificações.
+Nesta sprint foram concluídas todas as histórias alocadas, além de algumas extras.
 
 # Issues
 
