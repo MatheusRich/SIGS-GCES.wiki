@@ -29,3 +29,15 @@
 * Indiara, signed off by Jhonatan: [Fixing code to pass tests](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/7fc96dba873321ee030d4ac9c74e0ac0645146ad)
 * Indiara, signed off by Jhonatan: [Fixing seed file](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/035394412cf9e9a9d3702a20269aacdb9e5a5a60)
 
+## Jhonatan e Marco Antonio
+### Commits
+* Marco, signed off by Jhonatan: [Dockerizing the Application](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/2f7f78ce1fc530e5fda21df37a0748093fa5655a)
+* Marco, signed off by Jhonatan: [Updating the GCS tutorial to set up docker](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/b37e31d0cd9a765cc63bb606401bb20d77cf5c9e)
+* Marco, signed off by Jhonatan: [Updating docker tutorial to set up the environment](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/ee344ee2261d3e19913b67f89390a143831e0750)
+* Jhonatan, signed off by Marco: [Updating git ignore file](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/a1fce456142ae4447d08630c0bd2886a2dc95eed)
+* Marco, signed off by Jhonatan: [Making exception for user that doesnt belong to a department in filte…](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/afea28b9a62c05f96cccf184bbe0c76b2a4c75b3)
+* Marco, signed off by Jhonatan: [Removing useless shift validation to solicitate allocation](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/19244f96b072776ff313ca99e0546d9438c4484f)
+* Jhonatan, signed off by Marco: [Adding new pagination style in rooms and school_rooms views](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/ba0d33cb9657021b299eb9b5012fd86fbc9db6f3)
+* Jhonatan, signed off by Marco: [Adding gems to new pagination style](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/d395793467a996e231894a4b62d5be7812e4f9e6)
+* Jhonatan, signed off by Marco: [Improving pagination placement in rooms and school_rooms views](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/b8951f37f33c61e99603e519724f4809801469da)
+
