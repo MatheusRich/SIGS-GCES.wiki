@@ -12,3 +12,5 @@ Nesta sprint foram realizadas diversas refatorações no código, a fim de melho
 :white_check_mark: [**Refatorar reports_school_rooms_controller.rb**](https://github.com/MatheusRich/SIGS-GCES/pull/76/files)
 
 :white_check_mark: [**Refatorar cucumber features**](https://github.com/MatheusRich/SIGS-GCES/pull/78/files)
+
+:white_check_mark: [**Refatorar paths em parsers_controller**](https://github.com/MatheusRich/SIGS-GCES/pull/83/files)
