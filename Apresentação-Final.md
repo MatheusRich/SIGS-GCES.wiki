@@ -14,7 +14,6 @@
 * [**Planejamento**](https://github.com/MatheusRich/SIGS-GCES/wiki/Planejamento---Sprint-03)
 * [ **Resultados** ](https://github.com/MatheusRich/SIGS-GCES/wiki/Resultados---Sprint-03)
 
-
 ### Sprint 04
 * [**Planejamento**](https://github.com/MatheusRich/SIGS-GCES/wiki/Planejamento---Sprint-04)
 * [ **Resultados** ](https://github.com/MatheusRich/SIGS-GCES/wiki/Resultados---Sprint-04)
@@ -28,3 +27,10 @@
 * [ **Resultados** ](https://github.com/MatheusRich/SIGS-GCES/wiki/Resultados---Sprint-06)
 
 ## Resultados
+### Commits totais
+
+### Commits por contribuidor
+
+## Dificuldades
+
+## Decisões Tomadas
