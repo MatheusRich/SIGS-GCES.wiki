@@ -1,5 +1,5 @@
 # Duplas
-## Gabriel e Matheus
+## Gabriel e Matheus Henrique
 ### Commits
 * [Fixing Rubocop Requests](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/adf1d7ac602921d2126076d36a81201b9f5dbefb)
 * [Add pagination on school rooms](https://github.com/fga-gpp-mds/2017.1-SIGS/commit/e6e3d5ea498789513316a6fac662589f58c61e72)
