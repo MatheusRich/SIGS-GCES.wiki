@@ -28,5 +28,9 @@
 * [**Planejamento**](https://github.com/MatheusRich/SIGS-GCES/wiki/Planejamento---Sprint-06)
 * [ **Resultados** ](https://github.com/MatheusRich/SIGS-GCES/wiki/Resultados---Sprint-06)
 
+## Pareamentos
+* [**Relação de Pareamentos**](https://github.com/MatheusRich/SIGS-GCES/wiki/Pareamentos)
+
 ---
+
 # [Apresentação Final](https://github.com/MatheusRich/SIGS-GCES/wiki/Apresenta%C3%A7%C3%A3o-Final)
